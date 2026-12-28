@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 ruby '3.3.5'
 
 gem 'base64', '~> 0.3.0'
-gem 'csv', '~> 3.3'
+gem 'csv', '~> 3.4'
 gem 'jekyll'
 gem 'logger', '~> 1.7'
 gem 'minima', '~> 2.5'
